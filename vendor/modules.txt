@@ -207,10 +207,10 @@ github.com/prometheus/prometheus/util/annotations
 github.com/prometheus/prometheus/util/features
 github.com/prometheus/prometheus/util/kahansum
 github.com/prometheus/prometheus/util/strutil
-# github.com/sapcc/go-api-declarations v1.25.1
-## explicit; go 1.26
+# github.com/sapcc/go-api-declarations v1.26.0
+## explicit; go 1.27
 github.com/sapcc/go-api-declarations/bininfo
-# github.com/sapcc/go-bits v0.0.0-20261210170130-49c6c2318063
+# github.com/sapcc/go-bits v0.0.0-20261217094930-27aad442566d
 ## explicit; go 1.27
 github.com/sapcc/go-bits/errext
 github.com/sapcc/go-bits/logg

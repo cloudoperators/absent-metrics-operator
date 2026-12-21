@@ -21,6 +21,12 @@ The changes should be grouped using the following categories (in order of preced
 
 ## [Unreleased]
 
+### Changed
+
+- Add deduplication: Generate only one absence alert per metric when multiple source alerts in the same rule group use it.
+- Fix reconciliation retry handling when an error occurs.
+- Updated all dependencies to their latest version.
+
 ## 0.9.8 - 2026-02-12
 
 ### Changed
